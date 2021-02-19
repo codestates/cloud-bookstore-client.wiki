@@ -58,9 +58,11 @@ a tag가 error로 잡히지 않도록  <br>
 ## 상수 관련 변수
 - UPPERCASE
 
-## TSLint
-- console: false
-- semicolon: true
+## ESLint
+- no-console: error
+- semi: [error, always]
+- quotes: [error, double]
+- jsx-a11y/anchor-is-valid: off
 
 ## Prettier
 - trailing comma: true
@@ -70,6 +72,8 @@ a tag가 error로 잡히지 않도록  <br>
 
 # Version Settings
 - ![NPM](https://img.shields.io/badge/NPM-v6.14.10-black?logo=NPM)
+- ![typescript](https://img.shields.io/badge/TypeScript-v4.1.5-black?logo=typescript)
 - ![React](https://img.shields.io/badge/React-v16.8.6-black?logo=react)
+- ![eslint](https://img.shields.io/badge/esLint-v7.19.0-black?logo=eslint)
 - ![Node](https://img.shields.io/badge/Node-v14.15.4-black?logo=node.js)
 - ![MySQL](https://img.shields.io/badge/MySQL-v8.0.23-black?logo=mysql)
