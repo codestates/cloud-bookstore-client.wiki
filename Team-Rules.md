@@ -52,13 +52,13 @@ a tag가 error로 잡히지 않도록  <br>
     - ![ex](https://img.shields.io/badge/Ex\)-black) ClientSide
 
 ## Table 이름
-- **lowercase**
-    - ![ex](https://img.shields.io/badge/Ex\)-black) users
+- **Camel-case**
+    - ![ex](https://img.shields.io/badge/Ex\)-black) userLikes
 
 ## 상수 관련 변수
 - UPPERCASE
 
-## ESLint
+## TSLint
 - console: false
 - semicolon: true
 
