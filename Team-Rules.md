@@ -72,9 +72,9 @@ a tag가 error로 잡히지 않도록  <br>
 - single quote: false
 
 # Version Settings
+- ![Node](https://img.shields.io/badge/Node-v15.9.0-black?logo=node.js)
 - ![NPM](https://img.shields.io/badge/NPM-v6.14.10-black?logo=NPM)
 - ![typescript](https://img.shields.io/badge/TypeScript-v4.1.5-black?logo=typescript)
 - ![React](https://img.shields.io/badge/React-v16.8.6-black?logo=react)
 - ![eslint](https://img.shields.io/badge/esLint-v7.19.0-black?logo=eslint)
-- ![Node](https://img.shields.io/badge/Node-v14.15.4-black?logo=node.js)
 - ![MySQL](https://img.shields.io/badge/MySQL-v8.0.23-black?logo=mysql)
