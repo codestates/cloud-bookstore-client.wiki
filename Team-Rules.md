@@ -1,6 +1,6 @@
 # Branch Template
 - Part + Subject number + Content number (이하 **pNum**으로 통칭)
-    - ![ex](https://img.shields.io/badge/Ex\)-black) **front1-1** / **back1-1**
+    - ![ex](https://img.shields.io/badge/Ex\)-black) **1-1** / **1-1**
 
 - taskcard가 없는 경우, temp로 브랜치를 생성합니다.
     - ![ex](https://img.shields.io/badge/Ex\)-black) **temp**
