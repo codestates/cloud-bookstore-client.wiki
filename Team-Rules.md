@@ -64,12 +64,25 @@ a tag가 error로 잡히지 않도록  <br>
 - semi: [error, always]
 - quotes: [error, double]
 - jsx-a11y/anchor-is-valid: off
+- @typescript-eslint/no-inferrable-types: off,
 
 ## Prettier
-- trailing comma: true
-- tab width: 2
-- semicolon: true
-- single quote: false
+- parser: typescript,
+- printWidth: 80,
+- tabWidth: 2,
+- semi: true,
+- singleQuote: true,
+- quoteProps: consistent,
+- trailingComma: all,
+- bracketSpacing: true,
+- endOfLine: lf
+
+## TypeScript
+- target: ESNEXT,
+- module: commonJs,
+- moduleResolution: node,
+- outDir: ./dist,
+- rootDir: ./src
 
 # Version Settings
 - ![Node](https://img.shields.io/badge/Node-v15.9.0-black?logo=node.js)
