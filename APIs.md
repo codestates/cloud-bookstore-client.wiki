@@ -1,2 +1,2 @@
 APIs
-https://app.gitbook.com/@paigekim29/s/cloud-bookstore/v/master/
+https://paigekim29.gitbook.io/cloud-bookstore/
