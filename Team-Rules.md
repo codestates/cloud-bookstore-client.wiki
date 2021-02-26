@@ -85,7 +85,7 @@ a tag가 error로 잡히지 않도록  <br>
 - rootDir: ./src
 
 # Version Settings
-- ![Node](https://img.shields.io/badge/Node-v15.9.0-black?logo=node.js)
+- ![Node](https://img.shields.io/badge/Node-v15.10.0-black?logo=node.js)
 - ![NPM](https://img.shields.io/badge/NPM-v7.5.3-black?logo=NPM)
 - ![typescript](https://img.shields.io/badge/TypeScript-v4.1.5-black?logo=typescript)
 - ![React](https://img.shields.io/badge/React-v16.8.6-black?logo=react)
