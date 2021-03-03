@@ -91,3 +91,6 @@ a tag가 error로 잡히지 않도록  <br>
 - ![React](https://img.shields.io/badge/React-v16.8.6-black?logo=react)
 - ![eslint](https://img.shields.io/badge/esLint-v7.19.0-black?logo=eslint)
 - ![MySQL](https://img.shields.io/badge/MySQL-v8.0.23-black?logo=mysql)
+
+# NPM Install
+- npm install --legacy-peer-deps (react-facebook-login과 현재 react 버전이 맞지 않아 다음과 같은 방법으로 설치 부탁드립니다)
