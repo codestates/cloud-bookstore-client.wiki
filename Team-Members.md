@@ -25,14 +25,14 @@
     * 유저 구름 이용 내역 기능 구현
     * 유저 닉네임 수정 기능 구현
   * Front-end
-    * 유저 구름 사용 내역 - 적립/차감 기능 구현 및 css
-    * 유저 닉네임 수정 기능 구현 및 css
+    * 유저 구름 사용 내역 - 적립/차감 기능 및 반응형 css 구현
+    * 유저 닉네임 수정 기능 및 반응형 css 구현
     * 작품 리스트 - 라우터 처리
-    * 작품 리스트 - 작품 소개, 마지막으로 읽은 회차, 작품 회차 기능 구현 및 css
-    * 작품 리스트 - 관심 좋아요/싫어요 기능 구현 및 css
-    * 작품 리스트 - 구름 책방 공유 기능 구현 및 css
+    * 작품 리스트 - 작품 소개, 마지막으로 읽은 회차, 작품 회차 기능 및 반응형 css 구현
+    * 작품 리스트 - 관심 좋아요/싫어요 기능 및 반응형 css 구현
+    * 작품 리스트 - 구름 책방 공유 기능 및 반응형 css 구현
     * 검색 기능 구현
-    * 로그아웃 기능 구현 및 css
+    * 로그아웃 기능 및 반응형 css 구현
 
 ## 최상혁
 ![스크린샷 2021-02-15 오전 11 26 37](https://user-images.githubusercontent.com/70982342/107899142-d978c600-6f80-11eb-9e9b-728cae539bdb.png)
@@ -57,9 +57,9 @@
     * 유저 구름 사용 내역 날짜 필터링 기능 구현
     * 작품 완결 기능 구현
   * Front-end
-    * 소셜 로그인 기능 및 css 구현
-    * My Page - 최근 본 작품 기능 및 css 구현
-    * My Page - 관심 작품 기능 및 css 구현
+    * 소셜 로그인 기능 및 반응형 css 구현
+    * My Page - 최근 본 작품 기능 및 반응형 css 구현
+    * My Page - 관심 작품 기능 및 반응형 css 구현
 
 ## 조한준
 ![스크린샷 2021-02-15 오전 11 26 56](https://user-images.githubusercontent.com/70982342/107899145-da115c80-6f80-11eb-9536-938f1d4d6341.png)
@@ -71,12 +71,12 @@
     * 아이디어 기획
     * 테스크 작성
   * Front-end
-    * My Page - 메뉴바 기능 및 css 구현
     * 전체적인 router 설정
-    * My Page - 작품 올리기 기능 및 css 구현
-    * My Page - 작품 회차 올리기 기능 및 css 구현
-    * My Page - 작품 회차 수정/삭제 기능 및 css 구현
-    * 작품 회차 기능 및 css 구현
+    * My Page - 메뉴바 기능 및 반응형 css 구현
+    * My Page - 작품 올리기 기능 및 반응형 css 구현
+    * My Page - 작품 회차 올리기 기능 및 반응형 css 구현
+    * My Page - 작품 회차 수정/삭제 기능 및 반응형 css 구현
+    * 작품 회차 기능 및 반응형 css 구현
 
 ## 추성엽
 ![스크린샷 2021-02-15 오전 11 27 07](https://user-images.githubusercontent.com/70982342/107899134-d67dd580-6f80-11eb-9944-d534bd07854b.png)
@@ -89,10 +89,10 @@
     * 테스크 작성
   * Front-end
     * ESLint, Prettier, TypeScript 초기 설정
-    * Landing Page 기능 구현 및 css
-    * Footer 기능 구현 및 css
+    * Landing Page 기능 및 반응형 css 구현
+    * Footer 기능 및 반응형 css 구현
     * Main Page - component 분리 
-    * Navigation Bar 기능 구현 및 css
-    * Main Page -  랭킹, 판타지, 무협, 로멘스 component 분리 및 기능 구현 
-    * Category - 기능 구현 및 css
-    * Category - 드롭다운 메뉴(업데이트순, 제모순, 구름순, 관심순) 기능 구현 및 css
+    * Navigation Bar 기능 및 반응형 css 구현
+    * Main Page -  랭킹, 판타지, 무협, 로멘스 component 분리, 기능 및 반응형 css 구현
+    * Category - 기능 및 반응형 css 구현 
+    * Category - 드롭다운 메뉴(업데이트순, 제모순, 구름순, 관심순) 기능 및 반응형 css 구현
