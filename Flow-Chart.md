@@ -1,1 +1,1 @@
-![스크린샷 2021-02-22 오전 11 17 42](https://user-images.githubusercontent.com/70982342/108648912-a47bee80-74ff-11eb-825d-13915c029d89.png)
+![Flow Chart 001](https://user-images.githubusercontent.com/72306693/110298507-037d4f80-8038-11eb-96b5-8d598a328d84.jpeg)
