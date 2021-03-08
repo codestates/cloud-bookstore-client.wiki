@@ -82,17 +82,26 @@
 ![스크린샷 2021-02-15 오전 11 27 07](https://user-images.githubusercontent.com/70982342/107899134-d67dd580-6f80-11eb-9944-d534bd07854b.png)
 * [![danielsychoo](https://img.shields.io/badge/github-danielsychoo-black)](https://github.com/danielsychoo)
 * Position: Front-End/Presenter
-* Stack : TypeScript, React, React Hooks, React Router, swiper, react-select, node-sass, react-icons, aos, HTML, CSS
+* Stack : TypeScript, React, React Hooks, React Router,axios, swiper, react-select, node-sass, react-icons, aos, HTML, CSS
 * Contributions
   * Basic
     * 아이디어 기획
     * 테스크 작성
   * Front-end
     * ESLint, Prettier, TypeScript 초기 설정
-    * Landing Page 기능 및 반응형 css 구현
-    * Footer 기능 및 반응형 css 구현
-    * Main Page - component 분리 
-    * Navigation Bar 기능 및 반응형 css 구현
-    * Main Page -  랭킹, 판타지, 무협, 로멘스 component 분리, 기능 및 반응형 css 구현
-    * Category - 기능 및 반응형 css 구현 
-    * Category - 드롭다운 메뉴(업데이트순, 제모순, 구름순, 관심순) 기능 및 반응형 css 구현
+    * Landing Page 전체구조, 기능 및 반응형 css 구현
+    * Main Page -  전체구조, 기능 및 반응형 css 구현
+    * User Nav - 구조, 기능 및 반응형 css 구현
+    * Home - Slider 구현
+    * Home - category별 wrapper 구현
+    * 전체 페이지에서 사용 될 NovelWrapper component로 분리하여 구조, 기능 및 반응형 css 구현
+    * 전체 페이지에서 사용 될 NovelList Component로 분리하여 구조, 기능 및 반응형 css 구현
+    * Category Nav - 구조, 기능 및 반응형 css 구현
+    * Category 드롭다운 메뉴 (업데이트순, 제목순, 구름순, 관심순) 각 정렬 기능 및 반응형 css 구현
+    * Category Page(Home) - 구조, 기능 및 반응형 css 구현
+    * Category Page(판타지) - 구조, 기능 및 반응형 css 구현
+    * Category Page(무협) - 구조, 기능 및 반응형 css 구현
+    * Category Page(로맨스) - 구조, 기능 및 반응형 css 구현
+    * Footer 구조, 기능 및 반응형 css 구현
+    * 작품 댓글 작성/수정/삭제 기능 구현
+    * 전체 페이지 Component 분리 및 반응형 css 포맷 구조화
