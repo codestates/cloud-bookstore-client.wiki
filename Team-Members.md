@@ -102,6 +102,7 @@
     * Category Page(판타지) - 구조, 기능 및 반응형 css 구현
     * Category Page(무협) - 구조, 기능 및 반응형 css 구현
     * Category Page(로맨스) - 구조, 기능 및 반응형 css 구현
+    * 소설읽기 페이지 구조, 기능 및 반응형 css 구현
     * Footer 구조, 기능 및 반응형 css 구현
     * 작품 댓글 작성/수정/삭제 기능 구현
     * 전체 페이지 Component 분리 및 반응형 css 포맷 구조화
