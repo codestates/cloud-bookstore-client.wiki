@@ -93,4 +93,4 @@ a tag가 error로 잡히지 않도록  <br>
 - ![MySQL](https://img.shields.io/badge/MySQL-v8.0.23-black?logo=mysql)
 
 # NPM Install
-- npm install --legacy-peer-deps (react-scroll의 버젼이 현재 react 버전이 맞지 않아 다음과 같은 방법으로 설치 부탁드립니다)
+- npm install --legacy-peer-deps (react-scroll과 use-state-with-callback의 버젼이 현재 react 버전이 맞지 않아 다음과 같은 방법으로 설치 부탁드립니다)
