@@ -6,7 +6,7 @@
 # 홈
 ![](https://user-images.githubusercontent.com/73384519/110630166-5e55a900-81e8-11eb-8354-fca22b49e5dd.png)<br />
 ![](https://user-images.githubusercontent.com/73384519/110630347-965cec00-81e8-11eb-89b8-6ee82f89cd30.png)<br />
-![](https://user-images.githubusercontent.com/73384519/110630416-aaa0e900-81e8-11eb-8f22-a245db23a7d3.png)<br/>
+![](https://user-images.githubusercontent.com/73384519/110643607-9ca69480-81f7-11eb-9157-dc243f04b1b9.png)<br/>
 # 카테고리
 ![image](https://user-images.githubusercontent.com/70982342/110408067-569ee300-80c8-11eb-8331-89ae93ef7f0a.png)<br />
 # 작품 리스트
