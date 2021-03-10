@@ -81,6 +81,7 @@
     * 아이디어 기획
     * 테스크 작성
   * Front-end
+    * UI 디자인
     * 전체적인 router 설정
     * My Page - 메뉴바 기능 및 반응형 css 구현
     * My Page - 작품 올리기 기능 및 반응형 css 구현
