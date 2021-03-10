@@ -33,7 +33,7 @@
     * 작품 리스트 - 구름 책방 공유 기능 및 반응형 css 구현
     * 검색 기능 구현
     * 로그아웃 기능 및 반응형 css 구현
-    * My Page - 작품 회차 수정/삭제 기능 및 반응형 css 구현
+    * My Page - 작품 회차 수정/삭제 기능 구현
     * 코드 리뷰 및 리펙토링
 
 ## 최상혁
@@ -93,7 +93,7 @@
 ![스크린샷 2021-02-15 오전 11 27 07](https://user-images.githubusercontent.com/70982342/107899134-d67dd580-6f80-11eb-9944-d534bd07854b.png)
 * [![danielsychoo](https://img.shields.io/badge/github-danielsychoo-black)](https://github.com/danielsychoo)
 * Position: Front-End/Presenter
-* Stack : TypeScript, React, React Hooks, React Router,axios, swiper, react-select, node-sass, react-icons, aos, HTML, CSS
+* Stack : TypeScript, React, React Hooks, React Router, axios, swiper, react-select, node-sass, react-icons, aos, HTML, CSS
 * Contributions
   * Basic
     * 아이디어 기획
