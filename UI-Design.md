@@ -4,8 +4,9 @@
 ![스크린샷 2021-03-09 오후 2 27 09](https://user-images.githubusercontent.com/70982342/110423011-b1920380-80e3-11eb-8920-2ad5270f6cb2.png)<br />
 ![스크린샷 2021-03-09 오후 2 27 20](https://user-images.githubusercontent.com/70982342/110423008-af2fa980-80e3-11eb-958c-4bf1a28735fc.png)<br />
 # 홈
-![스크린샷 2021-03-09 오후 2 29 33](https://user-images.githubusercontent.com/70982342/110423180-f4ec7200-80e3-11eb-98d3-16d7696c8df2.png)<br />
-![스크린샷 2021-03-09 오후 2 29 47](https://user-images.githubusercontent.com/70982342/110423170-ef8f2780-80e3-11eb-8282-0dbd37e32155.png)<br />
+![](https://user-images.githubusercontent.com/73384519/110630166-5e55a900-81e8-11eb-8354-fca22b49e5dd.png)<br />
+![](https://user-images.githubusercontent.com/73384519/110630347-965cec00-81e8-11eb-89b8-6ee82f89cd30.png)<br />
+![](https://user-images.githubusercontent.com/73384519/110630416-aaa0e900-81e8-11eb-8f22-a245db23a7d3.png)<br/>
 # 카테고리
 ![image](https://user-images.githubusercontent.com/70982342/110408067-569ee300-80c8-11eb-8331-89ae93ef7f0a.png)<br />
 # 작품 리스트
