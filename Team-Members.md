@@ -2,7 +2,7 @@
 ![스크린샷 2021-02-15 오전 11 26 47](https://user-images.githubusercontent.com/70982342/107899149-daa9f300-6f80-11eb-9582-0a1ea982d530.png)
 * [![paigekim29](https://img.shields.io/badge/github-paigekim29-black)](https://github.com/paigekim29)
 * Position: Full-Stack(Back-End)/Team Leader
-* Stack: TypeScript, Node.js, express, TypeORM,  PM2, Amazon Web Services(AWS)-S3, CloudFront, EC2, Elastic Load Balancer, RDS, Route53, Certificate Manager, Docker, React, React Hooks, React Router, react-calendar, react-scroll, react-share, react-icons, HTML, CSS
+* Stack: TypeScript, Node.js, express, TypeORM, Amazon Web Services(AWS)-S3, CloudFront, EC2, Elastic Load Balancer, RDS, Route53, Certificate Manager, Docker, React, React Hooks, React Router, react-calendar, react-scroll, react-share, react-icons, HTML, CSS
 * Contributions:
   * Basic
     * 아이디어 기획
