@@ -81,6 +81,9 @@
     * 아이디어 기획
     * 테스크 작성
   * UI Design  
+    * Sketch 툴을 이용한 UI & Wireframe 디자인 및 설계
+    * 일반 및 반응형을 고려한 UI / UX 작업
+    * Zeplin을 통해 개발 소통
   * Front-end
     * 전체적인 router 설정
     * My Page - 메뉴바 기능 및 반응형 css 구현
