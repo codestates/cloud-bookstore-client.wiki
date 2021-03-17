@@ -75,7 +75,7 @@
 ![스크린샷 2021-02-15 오전 11 26 56](https://user-images.githubusercontent.com/70982342/107899145-da115c80-6f80-11eb-9536-938f1d4d6341.png)
 * [![kuzhi23](https://img.shields.io/badge/github-kuzhi23-black)](https://github.com/kuzhi23)
 * Position: Front-End/Designer
-* Stack: TypeScript, React, React Hooks, React Router, react-icons, node-sass, HTML, CSS
+* Stack: TypeScript, React, React Hooks, React Router, react-icons, node-sass, axios, HTML, CSS
 * Contributions
   * Basic
     * 아이디어 기획
@@ -85,6 +85,7 @@
     * 전체적인 router 설정
     * My Page - 메뉴바 기능 및 반응형 css 구현
     * My Page - 작품 올리기 기능 및 반응형 css 구현
+    * My Page - 작품 수정/삭제 기능 및 반응형 CSS 구현
     * My Page - 작품 회차 올리기 기능 및 반응형 css 구현
     * My Page - 작품 회차 수정/삭제 기능 및 반응형 css 구현
     * 작품 회차 기능 및 반응형 css 구현
